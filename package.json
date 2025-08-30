@@ -1,0 +1,13 @@
+{
+  "name": "Dinesh",
+  "age": 30,
+  "email": "dinesh@example.com",
+  "isActive": true,
+  "skills": ["Linux", "Windows", "GitHub"],
+  "address": {
+    "street": "123 Tech Lane",
+    "city": "Kalyan",
+    "state": "MH",
+    "postalCode": "421301"
+  }
+}
