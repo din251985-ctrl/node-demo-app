@@ -17,3 +17,6 @@ server.listen(PORT, () => {
 });
 
 Function WebGL2RenderingContext greet good evening
+
+function multiply(a, b){
+    return a * b;
