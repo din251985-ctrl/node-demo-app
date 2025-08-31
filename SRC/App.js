@@ -17,3 +17,7 @@ server.listen(PORT, () => {
 });
 
 Function WebGL2RenderingContext greet good evening
+
+function sum(a, b){
+    return a + b;
+}
